@@ -6,7 +6,9 @@ cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Debug \
    -DSpecUtils_ENABLE_D3_CHART=OFF \
    -DSpecUtils_BUILD_UNIT_TESTS=ON \
    -DSpecUtils_USING_NO_THREADING=ON \
-   -DSpecUtils_FLT_PARSE_METHOD="strtod" -D ../../../
+   -DSpecUtils_FLT_PARSE_METHOD="FastFloat" \
+   -DSpecUtils_FETCH_FAST_FLOAT=On \
+    ../../../
 ```
 
 ## Windows
