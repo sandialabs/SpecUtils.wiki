@@ -22,6 +22,17 @@ cmake -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Debug \
     ../../../
 ```
 
+```
+cmake -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release \
+   -DSpecUtils_ENABLE_D3_CHART=OFF \
+   -DSpecUtils_BUILD_UNIT_TESTS=ON \
+   -DSpecUtils_USING_NO_THREADING=ON \
+   -DSpecUtils_FLT_PARSE_METHOD="FastFloat" \
+   -DSpecUtils_FETCH_FAST_FLOAT=On \
+   -DSpecUtils_FORTRAN_SWIG=On \
+    ../../../
+```
+
 ## Windows
 ```
 cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Debug -DSpecUtils_ENABLE_D3_CHART=OFF `
