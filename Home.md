@@ -18,6 +18,7 @@ cmake -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Debug \
    -DSpecUtils_USING_NO_THREADING=ON \
    -DSpecUtils_FLT_PARSE_METHOD="FastFloat" \
    -DSpecUtils_FETCH_FAST_FLOAT=On \
+   -DSpecUtils_FORTRAN_SWIG=On \
     ../../../
 ```
 
